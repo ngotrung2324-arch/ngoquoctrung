@@ -2,3 +2,24 @@
 __pycache__/
 .pytest_cache/
 data/mes.db
+# Git binaries
+Git/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Secrets
+.env
+.env.*
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Test cache
+.pytest_cache/
+
